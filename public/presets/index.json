@@ -8,7 +8,13 @@
     "delay": 100,
     "gif": "ru-wave.gif",
     "project": "ru-wave.json",
-    "poster": "ru-wave.png"
+    "poster": "ru-wave.png",
+    "names": {
+      "en": "Russian tricolor · wave",
+      "ru": "Триколор · волна",
+      "ms": "Trikolor Rusia · ombak",
+      "zh": "俄罗斯三色旗 · 波浪"
+    }
   },
   {
     "id": "ru-ribbon",
@@ -19,7 +25,13 @@
     "delay": 80,
     "gif": "ru-ribbon.gif",
     "project": "ru-ribbon.json",
-    "poster": "ru-ribbon.png"
+    "poster": "ru-ribbon.png",
+    "names": {
+      "en": "Russian tricolor · ribbon",
+      "ru": "Триколор · лента",
+      "ms": "Trikolor Rusia · reben",
+      "zh": "俄罗斯三色旗 · 彩带"
+    }
   },
   {
     "id": "ru-hearts",
@@ -30,7 +42,13 @@
     "delay": 100,
     "gif": "ru-hearts.gif",
     "project": "ru-hearts.json",
-    "poster": "ru-hearts.png"
+    "poster": "ru-hearts.png",
+    "names": {
+      "en": "Russian tricolor · hearts",
+      "ru": "Триколор · сердца",
+      "ms": "Trikolor Rusia · hati",
+      "zh": "俄罗斯三色旗 · 爱心"
+    }
   },
   {
     "id": "ru-code",
@@ -41,7 +59,13 @@
     "delay": 100,
     "gif": "ru-code.gif",
     "project": "ru-code.json",
-    "poster": "ru-code.png"
+    "poster": "ru-code.png",
+    "names": {
+      "en": "RUSSIA · pixels",
+      "ru": "RUSSIA · сияние",
+      "ms": "RUSSIA · piksel",
+      "zh": "RUSSIA · 像素"
+    }
   },
   {
     "id": "my-flag",
@@ -52,7 +76,13 @@
     "delay": 80,
     "gif": "my-flag.gif",
     "project": "my-flag.json",
-    "poster": "my-flag.png"
+    "poster": "my-flag.png",
+    "names": {
+      "en": "Malaysia · flag",
+      "ru": "Малайзия · флаг",
+      "ms": "Malaysia · bendera",
+      "zh": "马来西亚 · 国旗"
+    }
   },
   {
     "id": "my-moon",
@@ -63,7 +93,13 @@
     "delay": 100,
     "gif": "my-moon.gif",
     "project": "my-moon.json",
-    "poster": "my-moon.png"
+    "poster": "my-moon.png",
+    "names": {
+      "en": "Malaysia · moon and star",
+      "ru": "Малайзия · луна и звезда",
+      "ms": "Malaysia · bulan dan bintang",
+      "zh": "马来西亚 · 月亮与星星"
+    }
   },
   {
     "id": "my-towers",
@@ -74,7 +110,13 @@
     "delay": 100,
     "gif": "my-towers.gif",
     "project": "my-towers.json",
-    "poster": "my-towers.png"
+    "poster": "my-towers.png",
+    "names": {
+      "en": "Kuala Lumpur · night",
+      "ru": "Куала-Лумпур · ночь",
+      "ms": "Kuala Lumpur · malam",
+      "zh": "吉隆坡 · 夜景"
+    }
   },
   {
     "id": "my-batik",
@@ -85,7 +127,13 @@
     "delay": 120,
     "gif": "my-batik.gif",
     "project": "my-batik.json",
-    "poster": "my-batik.png"
+    "poster": "my-batik.png",
+    "names": {
+      "en": "Batik · ornament",
+      "ru": "Батик · орнамент",
+      "ms": "Batik · corak",
+      "zh": "蜡染 · 纹样"
+    }
   },
   {
     "id": "my-hibiscus",
@@ -96,7 +144,13 @@
     "delay": 120,
     "gif": "my-hibiscus.gif",
     "project": "my-hibiscus.json",
-    "poster": "my-hibiscus.png"
+    "poster": "my-hibiscus.png",
+    "names": {
+      "en": "Bunga Raya · hibiscus",
+      "ru": "Bunga Raya · цветение",
+      "ms": "Bunga Raya · bunga",
+      "zh": "大红花 · 扶桑花"
+    }
   },
   {
     "id": "my-wau",
@@ -107,7 +161,13 @@
     "delay": 100,
     "gif": "my-wau.gif",
     "project": "my-wau.json",
-    "poster": "my-wau.png"
+    "poster": "my-wau.png",
+    "names": {
+      "en": "Wau Bulan · kite",
+      "ru": "Wau Bulan · полёт",
+      "ms": "Wau Bulan · layang-layang",
+      "zh": "月亮风筝"
+    }
   },
   {
     "id": "matrix",
@@ -118,7 +178,13 @@
     "delay": 100,
     "gif": "matrix.gif",
     "project": "matrix.json",
-    "poster": "matrix.png"
+    "poster": "matrix.png",
+    "names": {
+      "en": "Matrix · green rain",
+      "ru": "Матрица · цифровой дождь",
+      "ms": "Matrix · hujan hijau",
+      "zh": "矩阵 · 绿色雨"
+    }
   },
   {
     "id": "binary",
@@ -129,7 +195,13 @@
     "delay": 100,
     "gif": "binary.gif",
     "project": "binary.json",
-    "poster": "binary.png"
+    "poster": "binary.png",
+    "names": {
+      "en": "Binary stream",
+      "ru": "Двоичный поток",
+      "ms": "Aliran binari",
+      "zh": "二进制流"
+    }
   },
   {
     "id": "terminal",
@@ -140,7 +212,13 @@
     "delay": 100,
     "gif": "terminal.gif",
     "project": "terminal.json",
-    "poster": "terminal.png"
+    "poster": "terminal.png",
+    "names": {
+      "en": "Terminal · Hello world",
+      "ru": "Терминал · Hello world",
+      "ms": "Terminal · Hello world",
+      "zh": "终端 · Hello world"
+    }
   },
   {
     "id": "pacman",
@@ -151,7 +229,13 @@
     "delay": 100,
     "gif": "pacman.gif",
     "project": "pacman.json",
-    "poster": "pacman.png"
+    "poster": "pacman.png",
+    "names": {
+      "en": "Arcade · maze",
+      "ru": "Аркада · погоня",
+      "ms": "Arked · maze",
+      "zh": "街机 · 迷宫"
+    }
   },
   {
     "id": "invaders",
@@ -162,7 +246,13 @@
     "delay": 120,
     "gif": "invaders.gif",
     "project": "invaders.json",
-    "poster": "invaders.png"
+    "poster": "invaders.png",
+    "names": {
+      "en": "Space arcade",
+      "ru": "Космические гости",
+      "ms": "Arked angkasa",
+      "zh": "太空街机"
+    }
   },
   {
     "id": "snake",
@@ -173,7 +263,13 @@
     "delay": 80,
     "gif": "snake.gif",
     "project": "snake.json",
-    "poster": "snake.png"
+    "poster": "snake.png",
+    "names": {
+      "en": "Snake · around the grid",
+      "ru": "Змейка · по контуру",
+      "ms": "Ular · mengelilingi grid",
+      "zh": "贪吃蛇 · 网格巡游"
+    }
   },
   {
     "id": "git",
@@ -184,7 +280,13 @@
     "delay": 100,
     "gif": "git.gif",
     "project": "git.json",
-    "poster": "git.png"
+    "poster": "git.png",
+    "names": {
+      "en": "Git · branch and merge",
+      "ru": "Git · ветка и слияние",
+      "ms": "Git · cabang dan gabung",
+      "zh": "Git · 分支与合并"
+    }
   },
   {
     "id": "network",
@@ -195,7 +297,13 @@
     "delay": 80,
     "gif": "network.gif",
     "project": "network.json",
-    "poster": "network.png"
+    "poster": "network.png",
+    "names": {
+      "en": "Network · packet transfer",
+      "ru": "Сеть · пакеты данных",
+      "ms": "Rangkaian · pemindahan paket",
+      "zh": "网络 · 数据包传输"
+    }
   },
   {
     "id": "cpu",
@@ -206,7 +314,13 @@
     "delay": 100,
     "gif": "cpu.gif",
     "project": "cpu.json",
-    "poster": "cpu.png"
+    "poster": "cpu.png",
+    "names": {
+      "en": "CPU · load",
+      "ru": "CPU · нагрузка",
+      "ms": "CPU · beban",
+      "zh": "CPU · 负载"
+    }
   },
   {
     "id": "rgb-code",
@@ -217,7 +331,13 @@
     "delay": 100,
     "gif": "rgb-code.gif",
     "project": "rgb-code.json",
-    "poster": "rgb-code.png"
+    "poster": "rgb-code.png",
+    "names": {
+      "en": "Code · RGB",
+      "ru": "Код · RGB",
+      "ms": "Kod · RGB",
+      "zh": "代码 · RGB"
+    }
   },
   {
     "id": "my40-flag-surf",
@@ -228,7 +348,13 @@
     "delay": 80,
     "gif": "my40-flag-surf.gif",
     "project": "my40-flag-surf.json",
-    "poster": "my40-flag-surf.png"
+    "poster": "my40-flag-surf.png",
+    "names": {
+      "en": "Flag · strong wave",
+      "ru": "Флаг · сильная волна",
+      "ms": "Bendera · ombak kuat",
+      "zh": "国旗 · 强波浪"
+    }
   },
   {
     "id": "my40-flag-parade",
@@ -239,7 +365,13 @@
     "delay": 80,
     "gif": "my40-flag-parade.gif",
     "project": "my40-flag-parade.json",
-    "poster": "my40-flag-parade.png"
+    "poster": "my40-flag-parade.png",
+    "names": {
+      "en": "Flag · stripe parade",
+      "ru": "Флаг · парад флажков",
+      "ms": "Bendera · perarakan jalur",
+      "zh": "国旗 · 条纹巡游"
+    }
   },
   {
     "id": "my40-flag-fold",
@@ -250,7 +382,13 @@
     "delay": 80,
     "gif": "my40-flag-fold.gif",
     "project": "my40-flag-fold.json",
-    "poster": "my40-flag-fold.png"
+    "poster": "my40-flag-fold.png",
+    "names": {
+      "en": "Flag · folds",
+      "ru": "Флаг · складки",
+      "ms": "Bendera · lipatan",
+      "zh": "国旗 · 褶皱"
+    }
   },
   {
     "id": "my40-flag-ribbon",
@@ -261,7 +399,13 @@
     "delay": 80,
     "gif": "my40-flag-ribbon.gif",
     "project": "my40-flag-ribbon.json",
-    "poster": "my40-flag-ribbon.png"
+    "poster": "my40-flag-ribbon.png",
+    "names": {
+      "en": "Flag · ribbon wave",
+      "ru": "Флаг · летящая лента",
+      "ms": "Bendera · gelombang reben",
+      "zh": "国旗 · 彩带波浪"
+    }
   },
   {
     "id": "my40-merdeka",
@@ -272,7 +416,13 @@
     "delay": 80,
     "gif": "my40-merdeka.gif",
     "project": "my40-merdeka.json",
-    "poster": "my40-merdeka.png"
+    "poster": "my40-merdeka.png",
+    "names": {
+      "en": "MERDEKA · fireworks",
+      "ru": "MERDEKA · праздник",
+      "ms": "MERDEKA · bunga api",
+      "zh": "MERDEKA · 烟花"
+    }
   },
   {
     "id": "my40-malaysia",
@@ -283,7 +433,13 @@
     "delay": 80,
     "gif": "my40-malaysia.gif",
     "project": "my40-malaysia.json",
-    "poster": "my40-malaysia.png"
+    "poster": "my40-malaysia.png",
+    "names": {
+      "en": "MALAYSIA · bright parade",
+      "ru": "MALAYSIA · бегущая надпись",
+      "ms": "MALAYSIA · perarakan ceria",
+      "zh": "MALAYSIA · 缤纷巡游"
+    }
   },
   {
     "id": "my40-jalur",
@@ -294,7 +450,13 @@
     "delay": 80,
     "gif": "my40-jalur.gif",
     "project": "my40-jalur.json",
-    "poster": "my40-jalur.png"
+    "poster": "my40-jalur.png",
+    "names": {
+      "en": "JALUR · lively stripes",
+      "ru": "JALUR · полосы славы",
+      "ms": "JALUR · jalur rancak",
+      "zh": "JALUR · 活力条纹"
+    }
   },
   {
     "id": "my40-love-my",
@@ -305,7 +467,13 @@
     "delay": 80,
     "gif": "my40-love-my.gif",
     "project": "my40-love-my.json",
-    "poster": "my40-love-my.png"
+    "poster": "my40-love-my.png",
+    "names": {
+      "en": "MY · hearts",
+      "ru": "MY · сердца",
+      "ms": "MY · hati",
+      "zh": "MY · 爱心"
+    }
   },
   {
     "id": "my40-petronas",
@@ -316,7 +484,13 @@
     "delay": 80,
     "gif": "my40-petronas.gif",
     "project": "my40-petronas.json",
-    "poster": "my40-petronas.png"
+    "poster": "my40-petronas.png",
+    "names": {
+      "en": "Petronas · bridge and lights",
+      "ru": "Петронас · башни и прожекторы",
+      "ms": "Petronas · jambatan dan cahaya",
+      "zh": "双子塔 · 天桥与灯光"
+    }
   },
   {
     "id": "my40-kl-tower",
@@ -327,7 +501,13 @@
     "delay": 80,
     "gif": "my40-kl-tower.gif",
     "project": "my40-kl-tower.json",
-    "poster": "my40-kl-tower.png"
+    "poster": "my40-kl-tower.png",
+    "names": {
+      "en": "Kuala Lumpur · TV tower",
+      "ru": "Куала-Лумпур · телебашня",
+      "ms": "Kuala Lumpur · Menara KL",
+      "zh": "吉隆坡 · 电视塔"
+    }
   },
   {
     "id": "my40-penang",
@@ -338,7 +518,13 @@
     "delay": 80,
     "gif": "my40-penang.gif",
     "project": "my40-penang.json",
-    "poster": "my40-penang.png"
+    "poster": "my40-penang.png",
+    "names": {
+      "en": "Penang · bridge",
+      "ru": "Пенанг · мост",
+      "ms": "Pulau Pinang · jambatan",
+      "zh": "槟城 · 大桥"
+    }
   },
   {
     "id": "my40-melaka",
@@ -349,7 +535,13 @@
     "delay": 80,
     "gif": "my40-melaka.gif",
     "project": "my40-melaka.json",
-    "poster": "my40-melaka.png"
+    "poster": "my40-melaka.png",
+    "names": {
+      "en": "Melaka · red house",
+      "ru": "Мелака · красные дома",
+      "ms": "Melaka · rumah merah",
+      "zh": "马六甲 · 红屋"
+    }
   },
   {
     "id": "my40-batu",
@@ -360,7 +552,13 @@
     "delay": 80,
     "gif": "my40-batu.gif",
     "project": "my40-batu.json",
-    "poster": "my40-batu.png"
+    "poster": "my40-batu.png",
+    "names": {
+      "en": "Batu Caves · rainbow steps",
+      "ru": "Batu Caves · цветные ступени",
+      "ms": "Batu Caves · tangga pelangi",
+      "zh": "黑风洞 · 彩虹阶梯"
+    }
   },
   {
     "id": "my40-langkawi",
@@ -371,7 +569,13 @@
     "delay": 80,
     "gif": "my40-langkawi.gif",
     "project": "my40-langkawi.json",
-    "poster": "my40-langkawi.png"
+    "poster": "my40-langkawi.png",
+    "names": {
+      "en": "Langkawi · eagle and waves",
+      "ru": "Лангкави · море и лодка",
+      "ms": "Langkawi · helang dan ombak",
+      "zh": "兰卡威 · 雄鹰与波浪"
+    }
   },
   {
     "id": "my40-sabah",
@@ -382,7 +586,13 @@
     "delay": 80,
     "gif": "my40-sabah.gif",
     "project": "my40-sabah.json",
-    "poster": "my40-sabah.png"
+    "poster": "my40-sabah.png",
+    "names": {
+      "en": "Sabah · Kinabalu",
+      "ru": "Сабах · Кинабалу",
+      "ms": "Sabah · Kinabalu",
+      "zh": "沙巴 · 神山"
+    }
   },
   {
     "id": "my40-sarawak",
@@ -393,7 +603,13 @@
     "delay": 80,
     "gif": "my40-sarawak.gif",
     "project": "my40-sarawak.json",
-    "poster": "my40-sarawak.png"
+    "poster": "my40-sarawak.png",
+    "names": {
+      "en": "Sarawak · longhouse",
+      "ru": "Саравак · длинный дом",
+      "ms": "Sarawak · rumah panjang",
+      "zh": "砂拉越 · 长屋"
+    }
   },
   {
     "id": "my40-bunga-raya",
@@ -404,7 +620,13 @@
     "delay": 80,
     "gif": "my40-bunga-raya.gif",
     "project": "my40-bunga-raya.json",
-    "poster": "my40-bunga-raya.png"
+    "poster": "my40-bunga-raya.png",
+    "names": {
+      "en": "Bunga Raya · bloom",
+      "ru": "Bunga Raya · раскрытие",
+      "ms": "Bunga Raya · mekar",
+      "zh": "大红花 · 绽放"
+    }
   },
   {
     "id": "my40-wau-bulan",
@@ -415,7 +637,13 @@
     "delay": 80,
     "gif": "my40-wau-bulan.gif",
     "project": "my40-wau-bulan.json",
-    "poster": "my40-wau-bulan.png"
+    "poster": "my40-wau-bulan.png",
+    "names": {
+      "en": "Wau Bulan · flight",
+      "ru": "Wau Bulan · полёт",
+      "ms": "Wau Bulan · terbang",
+      "zh": "月亮风筝 · 飞翔"
+    }
   },
   {
     "id": "my40-batik-dance",
@@ -426,7 +654,13 @@
     "delay": 80,
     "gif": "my40-batik-dance.gif",
     "project": "my40-batik-dance.json",
-    "poster": "my40-batik-dance.png"
+    "poster": "my40-batik-dance.png",
+    "names": {
+      "en": "Batik · dancing diamonds",
+      "ru": "Батик · танец ромбов",
+      "ms": "Batik · berlian menari",
+      "zh": "蜡染 · 菱形舞动"
+    }
   },
   {
     "id": "my40-songket",
@@ -437,7 +671,13 @@
     "delay": 80,
     "gif": "my40-songket.gif",
     "project": "my40-songket.json",
-    "poster": "my40-songket.png"
+    "poster": "my40-songket.png",
+    "names": {
+      "en": "Songket · golden weave",
+      "ru": "Сонгкет · золотое плетение",
+      "ms": "Songket · tenunan emas",
+      "zh": "宋吉锦 · 金色织纹"
+    }
   },
   {
     "id": "my40-ketupat",
@@ -448,7 +688,13 @@
     "delay": 80,
     "gif": "my40-ketupat.gif",
     "project": "my40-ketupat.json",
-    "poster": "my40-ketupat.png"
+    "poster": "my40-ketupat.png",
+    "names": {
+      "en": "Ketupat · woven packets",
+      "ru": "Кетупат · качающиеся плетёнки",
+      "ms": "Ketupat · bungkusan anyaman",
+      "zh": "马来粽 · 编织包裹"
+    }
   },
   {
     "id": "my40-kompang",
@@ -459,7 +705,13 @@
     "delay": 80,
     "gif": "my40-kompang.gif",
     "project": "my40-kompang.json",
-    "poster": "my40-kompang.png"
+    "poster": "my40-kompang.png",
+    "names": {
+      "en": "Kompang · drum rhythm",
+      "ru": "Компанґ · ритм барабанов",
+      "ms": "Kompang · irama gendang",
+      "zh": "手鼓 · 鼓点"
+    }
   },
   {
     "id": "my40-gasing",
@@ -470,7 +722,13 @@
     "delay": 80,
     "gif": "my40-gasing.gif",
     "project": "my40-gasing.json",
-    "poster": "my40-gasing.png"
+    "poster": "my40-gasing.png",
+    "names": {
+      "en": "Gasing · spinning top",
+      "ru": "Гасинг · вращающийся волчок",
+      "ms": "Gasing · putaran",
+      "zh": "陀螺 · 旋转"
+    }
   },
   {
     "id": "my40-raya",
@@ -481,7 +739,13 @@
     "delay": 80,
     "gif": "my40-raya.gif",
     "project": "my40-raya.json",
-    "poster": "my40-raya.png"
+    "poster": "my40-raya.png",
+    "names": {
+      "en": "RAYA · festive lights",
+      "ru": "RAYA · праздничные огни",
+      "ms": "RAYA · lampu perayaan",
+      "zh": "RAYA · 节庆灯光"
+    }
   },
   {
     "id": "my40-hornbill",
@@ -492,7 +756,13 @@
     "delay": 80,
     "gif": "my40-hornbill.gif",
     "project": "my40-hornbill.json",
-    "poster": "my40-hornbill.png"
+    "poster": "my40-hornbill.png",
+    "names": {
+      "en": "Hornbill · flight",
+      "ru": "Птица-носорог · полёт",
+      "ms": "Enggang · terbang",
+      "zh": "犀鸟 · 飞翔"
+    }
   },
   {
     "id": "my40-harimau",
@@ -503,7 +773,13 @@
     "delay": 80,
     "gif": "my40-harimau.gif",
     "project": "my40-harimau.json",
-    "poster": "my40-harimau.png"
+    "poster": "my40-harimau.png",
+    "names": {
+      "en": "Malayan tiger · run",
+      "ru": "Малайский тигр · бег",
+      "ms": "Harimau Malaya · berlari",
+      "zh": "马来虎 · 奔跑"
+    }
   },
   {
     "id": "my40-penyu",
@@ -514,7 +790,13 @@
     "delay": 80,
     "gif": "my40-penyu.gif",
     "project": "my40-penyu.json",
-    "poster": "my40-penyu.png"
+    "poster": "my40-penyu.png",
+    "names": {
+      "en": "Sea turtle · swim",
+      "ru": "Морская черепаха · заплыв",
+      "ms": "Penyu · berenang",
+      "zh": "海龟 · 游泳"
+    }
   },
   {
     "id": "my40-tropics",
@@ -525,7 +807,13 @@
     "delay": 80,
     "gif": "my40-tropics.gif",
     "project": "my40-tropics.json",
-    "poster": "my40-tropics.png"
+    "poster": "my40-tropics.png",
+    "names": {
+      "en": "Tropics · palms and waves",
+      "ru": "Тропики · ветер в пальмах",
+      "ms": "Tropika · palma dan ombak",
+      "zh": "热带 · 棕榈与波浪"
+    }
   },
   {
     "id": "my40-reef",
@@ -536,7 +824,13 @@
     "delay": 80,
     "gif": "my40-reef.gif",
     "project": "my40-reef.json",
-    "poster": "my40-reef.png"
+    "poster": "my40-reef.png",
+    "names": {
+      "en": "Corals · reef life",
+      "ru": "Малайзия · рыбы рифа",
+      "ms": "Karang · kehidupan terumbu",
+      "zh": "珊瑚 · 礁石生命"
+    }
   },
   {
     "id": "my40-orangutan",
@@ -547,7 +841,13 @@
     "delay": 80,
     "gif": "my40-orangutan.gif",
     "project": "my40-orangutan.json",
-    "poster": "my40-orangutan.png"
+    "poster": "my40-orangutan.png",
+    "names": {
+      "en": "Borneo · orangutan",
+      "ru": "Борнео · орангутан",
+      "ms": "Borneo · orang utan",
+      "zh": "婆罗洲 · 红毛猩猩"
+    }
   },
   {
     "id": "my40-rafflesia",
@@ -558,7 +858,13 @@
     "delay": 80,
     "gif": "my40-rafflesia.gif",
     "project": "my40-rafflesia.json",
-    "poster": "my40-rafflesia.png"
+    "poster": "my40-rafflesia.png",
+    "names": {
+      "en": "Rafflesia · giant bloom",
+      "ru": "Раффлезия · огромный цветок",
+      "ms": "Rafflesia · bunga gergasi",
+      "zh": "大王花 · 巨花"
+    }
   },
   {
     "id": "my40-monsoon",
@@ -569,7 +875,13 @@
     "delay": 80,
     "gif": "my40-monsoon.gif",
     "project": "my40-monsoon.json",
-    "poster": "my40-monsoon.png"
+    "poster": "my40-monsoon.png",
+    "names": {
+      "en": "Monsoon · downpour",
+      "ru": "Малайзия · ливень",
+      "ms": "Monsun · hujan lebat",
+      "zh": "季风 · 暴雨"
+    }
   },
   {
     "id": "my40-nasi-lemak",
@@ -580,7 +892,13 @@
     "delay": 80,
     "gif": "my40-nasi-lemak.gif",
     "project": "my40-nasi-lemak.json",
-    "poster": "my40-nasi-lemak.png"
+    "poster": "my40-nasi-lemak.png",
+    "names": {
+      "en": "Nasi lemak · steaming rice",
+      "ru": "Наси лемак · пар над рисом",
+      "ms": "Nasi lemak · wap nasi",
+      "zh": "椰浆饭 · 热气"
+    }
   },
   {
     "id": "my40-satay",
@@ -591,7 +909,13 @@
     "delay": 80,
     "gif": "my40-satay.gif",
     "project": "my40-satay.json",
-    "poster": "my40-satay.png"
+    "poster": "my40-satay.png",
+    "names": {
+      "en": "Satay · grill lights",
+      "ru": "Сатай · огонь гриля",
+      "ms": "Satay · api panggang",
+      "zh": "沙爹 · 烤火"
+    }
   },
   {
     "id": "my40-teh-tarik",
@@ -602,7 +926,13 @@
     "delay": 80,
     "gif": "my40-teh-tarik.gif",
     "project": "my40-teh-tarik.json",
-    "poster": "my40-teh-tarik.png"
+    "poster": "my40-teh-tarik.png",
+    "names": {
+      "en": "Teh tarik · pulled tea",
+      "ru": "Те тарик · переливание чая",
+      "ms": "Teh tarik · tarikan teh",
+      "zh": "拉茶 · 倒茶"
+    }
   },
   {
     "id": "my40-durian",
@@ -613,7 +943,13 @@
     "delay": 80,
     "gif": "my40-durian.gif",
     "project": "my40-durian.json",
-    "poster": "my40-durian.png"
+    "poster": "my40-durian.png",
+    "names": {
+      "en": "Durian · opening",
+      "ru": "Дуриан · вращение",
+      "ms": "Durian · membuka",
+      "zh": "榴莲 · 开壳"
+    }
   },
   {
     "id": "my40-laksa",
@@ -624,7 +960,13 @@
     "delay": 80,
     "gif": "my40-laksa.gif",
     "project": "my40-laksa.json",
-    "poster": "my40-laksa.png"
+    "poster": "my40-laksa.png",
+    "names": {
+      "en": "Laksa · hot noodles",
+      "ru": "Лакса · горячая лапша",
+      "ms": "Laksa · mi panas",
+      "zh": "叻沙 · 热面"
+    }
   },
   {
     "id": "my40-roti-canai",
@@ -635,7 +977,13 @@
     "delay": 80,
     "gif": "my40-roti-canai.gif",
     "project": "my40-roti-canai.json",
-    "poster": "my40-roti-canai.png"
+    "poster": "my40-roti-canai.png",
+    "names": {
+      "en": "Roti canai · flip",
+      "ru": "Роти чанай · подбрасывание",
+      "ms": "Roti canai · terbalik",
+      "zh": "印度煎饼 · 翻转"
+    }
   },
   {
     "id": "my40-cendol",
@@ -646,7 +994,13 @@
     "delay": 80,
     "gif": "my40-cendol.gif",
     "project": "my40-cendol.json",
-    "poster": "my40-cendol.png"
+    "poster": "my40-cendol.png",
+    "names": {
+      "en": "Cendol · sweet waves",
+      "ru": "Чендол · ледяной десерт",
+      "ms": "Cendol · ombak manis",
+      "zh": "煎蕊 · 甜蜜波浪"
+    }
   },
   {
     "id": "my40-kuih",
@@ -657,6 +1011,2392 @@
     "delay": 80,
     "gif": "my40-kuih.gif",
     "project": "my40-kuih.json",
-    "poster": "my40-kuih.png"
+    "poster": "my40-kuih.png",
+    "names": {
+      "en": "Kuih · layered colors",
+      "ru": "Куих · разноцветные слои",
+      "ms": "Kuih · lapisan warna",
+      "zh": "糕点 · 彩色层次"
+    }
+  },
+  {
+    "id": "bts-01",
+    "name": "ARMY lightstick wave",
+    "names": {
+      "en": "ARMY lightstick wave",
+      "ru": "Волна лайтстиков ARMY",
+      "ms": "Gelombang lightstick ARMY",
+      "zh": "ARMY 应援棒波浪"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-01.gif",
+    "project": "bts-01.json",
+    "poster": "bts-01.png"
+  },
+  {
+    "id": "bts-02",
+    "name": "Seven on stage",
+    "names": {
+      "en": "Seven on stage",
+      "ru": "Семеро на сцене",
+      "ms": "Tujuh di pentas",
+      "zh": "七人舞台"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-02.gif",
+    "project": "bts-02.json",
+    "poster": "bts-02.png"
+  },
+  {
+    "id": "bts-03",
+    "name": "Purple ocean",
+    "names": {
+      "en": "Purple ocean",
+      "ru": "Фиолетовый океан",
+      "ms": "Lautan ungu",
+      "zh": "紫色海洋"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-03.gif",
+    "project": "bts-03.json",
+    "poster": "bts-03.png"
+  },
+  {
+    "id": "bts-04",
+    "name": "Concert laser sweep",
+    "names": {
+      "en": "Concert laser sweep",
+      "ru": "Концертные лазеры",
+      "ms": "Laser konsert",
+      "zh": "演唱会激光"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-04.gif",
+    "project": "bts-04.json",
+    "poster": "bts-04.png"
+  },
+  {
+    "id": "bts-05",
+    "name": "Confetti storm",
+    "names": {
+      "en": "Confetti storm",
+      "ru": "Вихрь конфетти",
+      "ms": "Ribut konfeti",
+      "zh": "彩纸风暴"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-05.gif",
+    "project": "bts-05.json",
+    "poster": "bts-05.png"
+  },
+  {
+    "id": "bts-06",
+    "name": "Seven dancing silhouettes",
+    "names": {
+      "en": "Seven dancing silhouettes",
+      "ru": "Семь танцующих силуэтов",
+      "ms": "Tujuh siluet menari",
+      "zh": "七人舞动剪影"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-06.gif",
+    "project": "bts-06.json",
+    "poster": "bts-06.png"
+  },
+  {
+    "id": "bts-07",
+    "name": "Encore hearts",
+    "names": {
+      "en": "Encore hearts",
+      "ru": "Сердца на бис",
+      "ms": "Hati encore",
+      "zh": "安可爱心"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-07.gif",
+    "project": "bts-07.json",
+    "poster": "bts-07.png"
+  },
+  {
+    "id": "bts-08",
+    "name": "Stadium spotlights",
+    "names": {
+      "en": "Stadium spotlights",
+      "ru": "Прожекторы стадиона",
+      "ms": "Lampu stadium",
+      "zh": "体育场聚光灯"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-08.gif",
+    "project": "bts-08.json",
+    "poster": "bts-08.png"
+  },
+  {
+    "id": "bts-09",
+    "name": "KL towers in purple",
+    "names": {
+      "en": "KL towers in purple",
+      "ru": "Башни КЛ в фиолетовом",
+      "ms": "Menara KL ungu",
+      "zh": "吉隆坡紫色双塔"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-09.gif",
+    "project": "bts-09.json",
+    "poster": "bts-09.png"
+  },
+  {
+    "id": "bts-10",
+    "name": "Malaysia concert flag",
+    "names": {
+      "en": "Malaysia concert flag",
+      "ru": "Флаг Малайзии на концерте",
+      "ms": "Bendera konsert Malaysia",
+      "zh": "马来西亚演唱会旗帜"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-10.gif",
+    "project": "bts-10.json",
+    "poster": "bts-10.png"
+  },
+  {
+    "id": "bts-11",
+    "name": "Lightstick relay",
+    "names": {
+      "en": "Lightstick relay",
+      "ru": "Эстафета лайтстиков",
+      "ms": "Geganti lightstick",
+      "zh": "应援棒接力"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-11.gif",
+    "project": "bts-11.json",
+    "poster": "bts-11.png"
+  },
+  {
+    "id": "bts-12",
+    "name": "Seven star orbit",
+    "names": {
+      "en": "Seven star orbit",
+      "ru": "Орбита семи звёзд",
+      "ms": "Orbit tujuh bintang",
+      "zh": "七星轨道"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-12.gif",
+    "project": "bts-12.json",
+    "poster": "bts-12.png"
+  },
+  {
+    "id": "bts-13",
+    "name": "Purple butterfly flight",
+    "names": {
+      "en": "Purple butterfly flight",
+      "ru": "Фиолетовые бабочки",
+      "ms": "Rama-rama ungu",
+      "zh": "紫蝶飞舞"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-13.gif",
+    "project": "bts-13.json",
+    "poster": "bts-13.png"
+  },
+  {
+    "id": "bts-14",
+    "name": "Drum pulse",
+    "names": {
+      "en": "Drum pulse",
+      "ru": "Пульс барабана",
+      "ms": "Denyut dram",
+      "zh": "鼓点脉冲"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-14.gif",
+    "project": "bts-14.json",
+    "poster": "bts-14.png"
+  },
+  {
+    "id": "bts-15",
+    "name": "Stage fireworks",
+    "names": {
+      "en": "Stage fireworks",
+      "ru": "Сценический фейерверк",
+      "ms": "Bunga api pentas",
+      "zh": "舞台烟花"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-15.gif",
+    "project": "bts-15.json",
+    "poster": "bts-15.png"
+  },
+  {
+    "id": "bts-16",
+    "name": "Ribbon dance",
+    "names": {
+      "en": "Ribbon dance",
+      "ru": "Танец лент",
+      "ms": "Tarian reben",
+      "zh": "彩带之舞"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-16.gif",
+    "project": "bts-16.json",
+    "poster": "bts-16.png"
+  },
+  {
+    "id": "bts-17",
+    "name": "Heart lightsticks",
+    "names": {
+      "en": "Heart lightsticks",
+      "ru": "Лайтстики-сердца",
+      "ms": "Lightstick hati",
+      "zh": "爱心应援棒"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-17.gif",
+    "project": "bts-17.json",
+    "poster": "bts-17.png"
+  },
+  {
+    "id": "bts-18",
+    "name": "Moving stage platforms",
+    "names": {
+      "en": "Moving stage platforms",
+      "ru": "Движущаяся сцена",
+      "ms": "Pelantar pentas bergerak",
+      "zh": "移动舞台"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-18.gif",
+    "project": "bts-18.json",
+    "poster": "bts-18.png"
+  },
+  {
+    "id": "bts-19",
+    "name": "Audience wave",
+    "names": {
+      "en": "Audience wave",
+      "ru": "Волна зрителей",
+      "ms": "Gelombang penonton",
+      "zh": "观众人浪"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-19.gif",
+    "project": "bts-19.json",
+    "poster": "bts-19.png"
+  },
+  {
+    "id": "bts-20",
+    "name": "ARIRANG finale sparks",
+    "names": {
+      "en": "ARIRANG finale sparks",
+      "ru": "Искры финала ARIRANG",
+      "ms": "Percikan akhir ARIRANG",
+      "zh": "ARIRANG 终场火花"
+    },
+    "category": "bts",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "bts-20.gif",
+    "project": "bts-20.json",
+    "poster": "bts-20.png"
+  },
+  {
+    "id": "china-01",
+    "name": "Chengdu panda parade",
+    "names": {
+      "en": "Chengdu panda parade",
+      "ru": "Парад панд Чэнду",
+      "ms": "Perarakan panda Chengdu",
+      "zh": "成都熊猫巡游"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-01.gif",
+    "project": "china-01.json",
+    "poster": "china-01.png"
+  },
+  {
+    "id": "china-02",
+    "name": "Panda in bamboo",
+    "names": {
+      "en": "Panda in bamboo",
+      "ru": "Панда в бамбуке",
+      "ms": "Panda dalam buluh",
+      "zh": "竹林熊猫"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-02.gif",
+    "project": "china-02.json",
+    "poster": "china-02.png"
+  },
+  {
+    "id": "china-03",
+    "name": "Shanghai skyline",
+    "names": {
+      "en": "Shanghai skyline",
+      "ru": "Огни Шанхая",
+      "ms": "Latar langit Shanghai",
+      "zh": "上海天际线"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-03.gif",
+    "project": "china-03.json",
+    "poster": "china-03.png"
+  },
+  {
+    "id": "china-04",
+    "name": "Oriental Pearl lights",
+    "names": {
+      "en": "Oriental Pearl lights",
+      "ru": "Огни Восточной жемчужины",
+      "ms": "Cahaya Oriental Pearl",
+      "zh": "东方明珠灯光"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-04.gif",
+    "project": "china-04.json",
+    "poster": "china-04.png"
+  },
+  {
+    "id": "china-05",
+    "name": "Huangpu river boats",
+    "names": {
+      "en": "Huangpu river boats",
+      "ru": "Лодки на Хуанпу",
+      "ms": "Bot Sungai Huangpu",
+      "zh": "黄浦江游船"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-05.gif",
+    "project": "china-05.json",
+    "poster": "china-05.png"
+  },
+  {
+    "id": "china-06",
+    "name": "Lantern festival",
+    "names": {
+      "en": "Lantern festival",
+      "ru": "Праздник фонарей",
+      "ms": "Pesta tanglung",
+      "zh": "灯会"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-06.gif",
+    "project": "china-06.json",
+    "poster": "china-06.png"
+  },
+  {
+    "id": "china-07",
+    "name": "Dragon dance",
+    "names": {
+      "en": "Dragon dance",
+      "ru": "Танец дракона",
+      "ms": "Tarian naga",
+      "zh": "舞龙"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-07.gif",
+    "project": "china-07.json",
+    "poster": "china-07.png"
+  },
+  {
+    "id": "china-08",
+    "name": "Sichuan hotpot",
+    "names": {
+      "en": "Sichuan hotpot",
+      "ru": "Сычуаньский хот-пот",
+      "ms": "Hotpot Sichuan",
+      "zh": "四川火锅"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-08.gif",
+    "project": "china-08.json",
+    "poster": "china-08.png"
+  },
+  {
+    "id": "china-09",
+    "name": "Chengdu tea steam",
+    "names": {
+      "en": "Chengdu tea steam",
+      "ru": "Чай в Чэнду",
+      "ms": "Wap teh Chengdu",
+      "zh": "成都茶香"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-09.gif",
+    "project": "china-09.json",
+    "poster": "china-09.png"
+  },
+  {
+    "id": "china-10",
+    "name": "Shanghai maglev",
+    "names": {
+      "en": "Shanghai maglev",
+      "ru": "Шанхайский маглев",
+      "ms": "Maglev Shanghai",
+      "zh": "上海磁悬浮"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-10.gif",
+    "project": "china-10.json",
+    "poster": "china-10.png"
+  },
+  {
+    "id": "china-11",
+    "name": "Sichuan face changing",
+    "names": {
+      "en": "Sichuan face changing",
+      "ru": "Сычуаньская смена масок",
+      "ms": "Pertukaran wajah Sichuan",
+      "zh": "川剧变脸"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-11.gif",
+    "project": "china-11.json",
+    "poster": "china-11.png"
+  },
+  {
+    "id": "china-12",
+    "name": "Red fan dance",
+    "names": {
+      "en": "Red fan dance",
+      "ru": "Танец красных вееров",
+      "ms": "Tarian kipas merah",
+      "zh": "红扇舞"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-12.gif",
+    "project": "china-12.json",
+    "poster": "china-12.png"
+  },
+  {
+    "id": "china-13",
+    "name": "Bamboo breeze",
+    "names": {
+      "en": "Bamboo breeze",
+      "ru": "Бамбуковый ветер",
+      "ms": "Bayu buluh",
+      "zh": "竹林微风"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-13.gif",
+    "project": "china-13.json",
+    "poster": "china-13.png"
+  },
+  {
+    "id": "china-14",
+    "name": "Shanghai bridge traffic",
+    "names": {
+      "en": "Shanghai bridge traffic",
+      "ru": "Мосты Шанхая",
+      "ms": "Trafik jambatan Shanghai",
+      "zh": "上海桥上车流"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-14.gif",
+    "project": "china-14.json",
+    "poster": "china-14.png"
+  },
+  {
+    "id": "china-15",
+    "name": "Xiaolongbao steam",
+    "names": {
+      "en": "Xiaolongbao steam",
+      "ru": "Пар сяолунбао",
+      "ms": "Wap xiaolongbao",
+      "zh": "小笼包热气"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-15.gif",
+    "project": "china-15.json",
+    "poster": "china-15.png"
+  },
+  {
+    "id": "china-16",
+    "name": "Koi pond",
+    "names": {
+      "en": "Koi pond",
+      "ru": "Пруд с карпами",
+      "ms": "Kolam koi",
+      "zh": "锦鲤池"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-16.gif",
+    "project": "china-16.json",
+    "poster": "china-16.png"
+  },
+  {
+    "id": "china-17",
+    "name": "Chengdu rain umbrellas",
+    "names": {
+      "en": "Chengdu rain umbrellas",
+      "ru": "Зонтики Чэнду",
+      "ms": "Payung hujan Chengdu",
+      "zh": "成都雨伞"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-17.gif",
+    "project": "china-17.json",
+    "poster": "china-17.png"
+  },
+  {
+    "id": "china-18",
+    "name": "Shanghai neon reflections",
+    "names": {
+      "en": "Shanghai neon reflections",
+      "ru": "Неоновые отражения Шанхая",
+      "ms": "Pantulan neon Shanghai",
+      "zh": "上海霓虹倒影"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-18.gif",
+    "project": "china-18.json",
+    "poster": "china-18.png"
+  },
+  {
+    "id": "china-19",
+    "name": "Dragon boat race",
+    "names": {
+      "en": "Dragon boat race",
+      "ru": "Гонки драконьих лодок",
+      "ms": "Lumba bot naga",
+      "zh": "龙舟竞渡"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-19.gif",
+    "project": "china-19.json",
+    "poster": "china-19.png"
+  },
+  {
+    "id": "china-20",
+    "name": "Panda and lanterns",
+    "names": {
+      "en": "Panda and lanterns",
+      "ru": "Панда и фонари",
+      "ms": "Panda dan tanglung",
+      "zh": "熊猫与灯笼"
+    },
+    "category": "china",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "china-20.gif",
+    "project": "china-20.json",
+    "poster": "china-20.png"
+  },
+  {
+    "id": "space-01",
+    "name": "Rocket launch",
+    "names": {
+      "en": "Rocket launch",
+      "ru": "Старт ракеты",
+      "ms": "Pelancaran roket",
+      "zh": "火箭发射"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-01.gif",
+    "project": "space-01.json",
+    "poster": "space-01.png"
+  },
+  {
+    "id": "space-02",
+    "name": "Ringed planet",
+    "names": {
+      "en": "Ringed planet",
+      "ru": "Планета с кольцами",
+      "ms": "Planet bergelang",
+      "zh": "环形行星"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-02.gif",
+    "project": "space-02.json",
+    "poster": "space-02.png"
+  },
+  {
+    "id": "space-03",
+    "name": "UFO patrol",
+    "names": {
+      "en": "UFO patrol",
+      "ru": "Патруль НЛО",
+      "ms": "Rondaan UFO",
+      "zh": "飞碟巡航"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-03.gif",
+    "project": "space-03.json",
+    "poster": "space-03.png"
+  },
+  {
+    "id": "space-04",
+    "name": "Meteor shower",
+    "names": {
+      "en": "Meteor shower",
+      "ru": "Метеорный дождь",
+      "ms": "Hujan meteor",
+      "zh": "流星雨"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-04.gif",
+    "project": "space-04.json",
+    "poster": "space-04.png"
+  },
+  {
+    "id": "space-05",
+    "name": "Satellite flyby",
+    "names": {
+      "en": "Satellite flyby",
+      "ru": "Пролёт спутника",
+      "ms": "Lintasan satelit",
+      "zh": "卫星掠过"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-05.gif",
+    "project": "space-05.json",
+    "poster": "space-05.png"
+  },
+  {
+    "id": "space-06",
+    "name": "Spacewalk",
+    "names": {
+      "en": "Spacewalk",
+      "ru": "Выход в космос",
+      "ms": "Berjalan di angkasa",
+      "zh": "太空漫步"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-06.gif",
+    "project": "space-06.json",
+    "poster": "space-06.png"
+  },
+  {
+    "id": "space-07",
+    "name": "Comet tail",
+    "names": {
+      "en": "Comet tail",
+      "ru": "Хвост кометы",
+      "ms": "Ekor komet",
+      "zh": "彗星尾迹"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-07.gif",
+    "project": "space-07.json",
+    "poster": "space-07.png"
+  },
+  {
+    "id": "space-08",
+    "name": "Binary stars",
+    "names": {
+      "en": "Binary stars",
+      "ru": "Двойная звезда",
+      "ms": "Bintang kembar",
+      "zh": "双星"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-08.gif",
+    "project": "space-08.json",
+    "poster": "space-08.png"
+  },
+  {
+    "id": "space-09",
+    "name": "Lunar rover",
+    "names": {
+      "en": "Lunar rover",
+      "ru": "Луноход",
+      "ms": "Rover bulan",
+      "zh": "月球车"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-09.gif",
+    "project": "space-09.json",
+    "poster": "space-09.png"
+  },
+  {
+    "id": "space-10",
+    "name": "Solar flare",
+    "names": {
+      "en": "Solar flare",
+      "ru": "Солнечная вспышка",
+      "ms": "Suar suria",
+      "zh": "太阳耀斑"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-10.gif",
+    "project": "space-10.json",
+    "poster": "space-10.png"
+  },
+  {
+    "id": "space-11",
+    "name": "Warp tunnel",
+    "names": {
+      "en": "Warp tunnel",
+      "ru": "Гипертуннель",
+      "ms": "Terowong warp",
+      "zh": "曲速隧道"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-11.gif",
+    "project": "space-11.json",
+    "poster": "space-11.png"
+  },
+  {
+    "id": "space-12",
+    "name": "Galaxy spiral",
+    "names": {
+      "en": "Galaxy spiral",
+      "ru": "Спираль галактики",
+      "ms": "Lingkaran galaksi",
+      "zh": "银河旋臂"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-12.gif",
+    "project": "space-12.json",
+    "poster": "space-12.png"
+  },
+  {
+    "id": "space-13",
+    "name": "Asteroid belt",
+    "names": {
+      "en": "Asteroid belt",
+      "ru": "Пояс астероидов",
+      "ms": "Jalur asteroid",
+      "zh": "小行星带"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-13.gif",
+    "project": "space-13.json",
+    "poster": "space-13.png"
+  },
+  {
+    "id": "space-14",
+    "name": "Alien signal",
+    "names": {
+      "en": "Alien signal",
+      "ru": "Сигнал пришельцев",
+      "ms": "Isyarat makhluk asing",
+      "zh": "外星信号"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-14.gif",
+    "project": "space-14.json",
+    "poster": "space-14.png"
+  },
+  {
+    "id": "space-15",
+    "name": "Moon phases",
+    "names": {
+      "en": "Moon phases",
+      "ru": "Фазы Луны",
+      "ms": "Fasa bulan",
+      "zh": "月相"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-15.gif",
+    "project": "space-15.json",
+    "poster": "space-15.png"
+  },
+  {
+    "id": "space-16",
+    "name": "Orbital docking",
+    "names": {
+      "en": "Orbital docking",
+      "ru": "Стыковка на орбите",
+      "ms": "Dok orbit",
+      "zh": "轨道对接"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-16.gif",
+    "project": "space-16.json",
+    "poster": "space-16.png"
+  },
+  {
+    "id": "space-17",
+    "name": "Aurora curtains",
+    "names": {
+      "en": "Aurora curtains",
+      "ru": "Полярное сияние",
+      "ms": "Tirai aurora",
+      "zh": "极光帷幕"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-17.gif",
+    "project": "space-17.json",
+    "poster": "space-17.png"
+  },
+  {
+    "id": "space-18",
+    "name": "Supernova bloom",
+    "names": {
+      "en": "Supernova bloom",
+      "ru": "Вспышка сверхновой",
+      "ms": "Letusan supernova",
+      "zh": "超新星绽放"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-18.gif",
+    "project": "space-18.json",
+    "poster": "space-18.png"
+  },
+  {
+    "id": "space-19",
+    "name": "Starship fleet",
+    "names": {
+      "en": "Starship fleet",
+      "ru": "Флот звездолётов",
+      "ms": "Armada kapal angkasa",
+      "zh": "星舰编队"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-19.gif",
+    "project": "space-19.json",
+    "poster": "space-19.png"
+  },
+  {
+    "id": "space-20",
+    "name": "Black hole lens",
+    "names": {
+      "en": "Black hole lens",
+      "ru": "Линза чёрной дыры",
+      "ms": "Kanta lohong hitam",
+      "zh": "黑洞引力透镜"
+    },
+    "category": "space",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "space-20.gif",
+    "project": "space-20.json",
+    "poster": "space-20.png"
+  },
+  {
+    "id": "ocean-01",
+    "name": "Tropical fish school",
+    "names": {
+      "en": "Tropical fish school",
+      "ru": "Стайка тропических рыб",
+      "ms": "Kumpulan ikan tropika",
+      "zh": "热带鱼群"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-01.gif",
+    "project": "ocean-01.json",
+    "poster": "ocean-01.png"
+  },
+  {
+    "id": "ocean-02",
+    "name": "Whale migration",
+    "names": {
+      "en": "Whale migration",
+      "ru": "Миграция китов",
+      "ms": "Migrasi paus",
+      "zh": "鲸群迁徙"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-02.gif",
+    "project": "ocean-02.json",
+    "poster": "ocean-02.png"
+  },
+  {
+    "id": "ocean-03",
+    "name": "Jellyfish pulse",
+    "names": {
+      "en": "Jellyfish pulse",
+      "ru": "Пульс медуз",
+      "ms": "Denyut obor-obor",
+      "zh": "水母脉动"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-03.gif",
+    "project": "ocean-03.json",
+    "poster": "ocean-03.png"
+  },
+  {
+    "id": "ocean-04",
+    "name": "Crab shuffle",
+    "names": {
+      "en": "Crab shuffle",
+      "ru": "Танец крабов",
+      "ms": "Tarian ketam",
+      "zh": "螃蟹横行"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-04.gif",
+    "project": "ocean-04.json",
+    "poster": "ocean-04.png"
+  },
+  {
+    "id": "ocean-05",
+    "name": "Sea turtle swim",
+    "names": {
+      "en": "Sea turtle swim",
+      "ru": "Морские черепахи",
+      "ms": "Penyu berenang",
+      "zh": "海龟游泳"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-05.gif",
+    "project": "ocean-05.json",
+    "poster": "ocean-05.png"
+  },
+  {
+    "id": "ocean-06",
+    "name": "Shark patrol",
+    "names": {
+      "en": "Shark patrol",
+      "ru": "Патруль акул",
+      "ms": "Rondaan jerung",
+      "zh": "鲨鱼巡游"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-06.gif",
+    "project": "ocean-06.json",
+    "poster": "ocean-06.png"
+  },
+  {
+    "id": "ocean-07",
+    "name": "Octopus dance",
+    "names": {
+      "en": "Octopus dance",
+      "ru": "Танец осьминогов",
+      "ms": "Tarian sotong kurita",
+      "zh": "章鱼舞蹈"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-07.gif",
+    "project": "ocean-07.json",
+    "poster": "ocean-07.png"
+  },
+  {
+    "id": "ocean-08",
+    "name": "Seahorse drift",
+    "names": {
+      "en": "Seahorse drift",
+      "ru": "Дрейф морских коньков",
+      "ms": "Hanyutan kuda laut",
+      "zh": "海马漂游"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-08.gif",
+    "project": "ocean-08.json",
+    "poster": "ocean-08.png"
+  },
+  {
+    "id": "ocean-09",
+    "name": "Pearl shells",
+    "names": {
+      "en": "Pearl shells",
+      "ru": "Жемчужные раковины",
+      "ms": "Cangkerang mutiara",
+      "zh": "珍珠贝壳"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-09.gif",
+    "project": "ocean-09.json",
+    "poster": "ocean-09.png"
+  },
+  {
+    "id": "ocean-10",
+    "name": "Coral garden",
+    "names": {
+      "en": "Coral garden",
+      "ru": "Коралловый сад",
+      "ms": "Taman karang",
+      "zh": "珊瑚花园"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-10.gif",
+    "project": "ocean-10.json",
+    "poster": "ocean-10.png"
+  },
+  {
+    "id": "ocean-11",
+    "name": "Breaking surf",
+    "names": {
+      "en": "Breaking surf",
+      "ru": "Морской прибой",
+      "ms": "Ombak pecah",
+      "zh": "碎浪"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-11.gif",
+    "project": "ocean-11.json",
+    "poster": "ocean-11.png"
+  },
+  {
+    "id": "ocean-12",
+    "name": "Deep bubbles",
+    "names": {
+      "en": "Deep bubbles",
+      "ru": "Глубинные пузыри",
+      "ms": "Buih laut dalam",
+      "zh": "深海气泡"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-12.gif",
+    "project": "ocean-12.json",
+    "poster": "ocean-12.png"
+  },
+  {
+    "id": "ocean-13",
+    "name": "Sailing regatta",
+    "names": {
+      "en": "Sailing regatta",
+      "ru": "Парусная регата",
+      "ms": "Regata layar",
+      "zh": "帆船赛"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-13.gif",
+    "project": "ocean-13.json",
+    "poster": "ocean-13.png"
+  },
+  {
+    "id": "ocean-14",
+    "name": "Submarine passage",
+    "names": {
+      "en": "Submarine passage",
+      "ru": "Проход субмарины",
+      "ms": "Lintasan kapal selam",
+      "zh": "潜艇航行"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-14.gif",
+    "project": "ocean-14.json",
+    "poster": "ocean-14.png"
+  },
+  {
+    "id": "ocean-15",
+    "name": "Bioluminescent tide",
+    "names": {
+      "en": "Bioluminescent tide",
+      "ru": "Светящийся прилив",
+      "ms": "Pasang biopendar",
+      "zh": "荧光潮汐"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-15.gif",
+    "project": "ocean-15.json",
+    "poster": "ocean-15.png"
+  },
+  {
+    "id": "ocean-16",
+    "name": "Flying fish",
+    "names": {
+      "en": "Flying fish",
+      "ru": "Летучие рыбы",
+      "ms": "Ikan terbang",
+      "zh": "飞鱼"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-16.gif",
+    "project": "ocean-16.json",
+    "poster": "ocean-16.png"
+  },
+  {
+    "id": "ocean-17",
+    "name": "Kelp forest",
+    "names": {
+      "en": "Kelp forest",
+      "ru": "Лес водорослей",
+      "ms": "Hutan kelp",
+      "zh": "海藻森林"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-17.gif",
+    "project": "ocean-17.json",
+    "poster": "ocean-17.png"
+  },
+  {
+    "id": "ocean-18",
+    "name": "Stingray glide",
+    "names": {
+      "en": "Stingray glide",
+      "ru": "Полёт скатов",
+      "ms": "Luncuran pari",
+      "zh": "鳐鱼滑翔"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-18.gif",
+    "project": "ocean-18.json",
+    "poster": "ocean-18.png"
+  },
+  {
+    "id": "ocean-19",
+    "name": "Storm at sea",
+    "names": {
+      "en": "Storm at sea",
+      "ru": "Шторм в море",
+      "ms": "Ribut di laut",
+      "zh": "海上风暴"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-19.gif",
+    "project": "ocean-19.json",
+    "poster": "ocean-19.png"
+  },
+  {
+    "id": "ocean-20",
+    "name": "Treasure reef",
+    "names": {
+      "en": "Treasure reef",
+      "ru": "Риф сокровищ",
+      "ms": "Terumbu harta",
+      "zh": "宝藏珊瑚礁"
+    },
+    "category": "ocean",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "ocean-20.gif",
+    "project": "ocean-20.json",
+    "poster": "ocean-20.png"
+  },
+  {
+    "id": "animals-01",
+    "name": "Cat prowl",
+    "names": {
+      "en": "Cat prowl",
+      "ru": "Кошачья прогулка",
+      "ms": "Kucing meronda",
+      "zh": "猫咪漫步"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-01.gif",
+    "project": "animals-01.json",
+    "poster": "animals-01.png"
+  },
+  {
+    "id": "animals-02",
+    "name": "Dog chase",
+    "names": {
+      "en": "Dog chase",
+      "ru": "Собачьи догонялки",
+      "ms": "Anjing mengejar",
+      "zh": "小狗追逐"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-02.gif",
+    "project": "animals-02.json",
+    "poster": "animals-02.png"
+  },
+  {
+    "id": "animals-03",
+    "name": "Rabbit hops",
+    "names": {
+      "en": "Rabbit hops",
+      "ru": "Прыжки кроликов",
+      "ms": "Arnab melompat",
+      "zh": "兔子跳跃"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-03.gif",
+    "project": "animals-03.json",
+    "poster": "animals-03.png"
+  },
+  {
+    "id": "animals-04",
+    "name": "Fox trot",
+    "names": {
+      "en": "Fox trot",
+      "ru": "Лисья рысь",
+      "ms": "Musang berlari",
+      "zh": "狐狸小跑"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-04.gif",
+    "project": "animals-04.json",
+    "poster": "animals-04.png"
+  },
+  {
+    "id": "animals-05",
+    "name": "Bird flock",
+    "names": {
+      "en": "Bird flock",
+      "ru": "Птичья стая",
+      "ms": "Kawanan burung",
+      "zh": "鸟群"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-05.gif",
+    "project": "animals-05.json",
+    "poster": "animals-05.png"
+  },
+  {
+    "id": "animals-06",
+    "name": "Butterfly meadow",
+    "names": {
+      "en": "Butterfly meadow",
+      "ru": "Луг бабочек",
+      "ms": "Padang rama-rama",
+      "zh": "蝴蝶草地"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-06.gif",
+    "project": "animals-06.json",
+    "poster": "animals-06.png"
+  },
+  {
+    "id": "animals-07",
+    "name": "Frog jumps",
+    "names": {
+      "en": "Frog jumps",
+      "ru": "Прыжки лягушек",
+      "ms": "Katak melompat",
+      "zh": "青蛙跳跃"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-07.gif",
+    "project": "animals-07.json",
+    "poster": "animals-07.png"
+  },
+  {
+    "id": "animals-08",
+    "name": "Snake slither",
+    "names": {
+      "en": "Snake slither",
+      "ru": "Змеиные изгибы",
+      "ms": "Ular menjalar",
+      "zh": "蛇行"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-08.gif",
+    "project": "animals-08.json",
+    "poster": "animals-08.png"
+  },
+  {
+    "id": "animals-09",
+    "name": "Elephant herd",
+    "names": {
+      "en": "Elephant herd",
+      "ru": "Стадо слонов",
+      "ms": "Kawanan gajah",
+      "zh": "象群"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-09.gif",
+    "project": "animals-09.json",
+    "poster": "animals-09.png"
+  },
+  {
+    "id": "animals-10",
+    "name": "Horse gallop",
+    "names": {
+      "en": "Horse gallop",
+      "ru": "Галоп лошадей",
+      "ms": "Kuda berderap",
+      "zh": "骏马奔驰"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-10.gif",
+    "project": "animals-10.json",
+    "poster": "animals-10.png"
+  },
+  {
+    "id": "animals-11",
+    "name": "Owl night flight",
+    "names": {
+      "en": "Owl night flight",
+      "ru": "Ночной полёт сов",
+      "ms": "Penerbangan burung hantu",
+      "zh": "猫头鹰夜飞"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-11.gif",
+    "project": "animals-11.json",
+    "poster": "animals-11.png"
+  },
+  {
+    "id": "animals-12",
+    "name": "Bee swarm",
+    "names": {
+      "en": "Bee swarm",
+      "ru": "Пчелиный рой",
+      "ms": "Kawanan lebah",
+      "zh": "蜂群"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-12.gif",
+    "project": "animals-12.json",
+    "poster": "animals-12.png"
+  },
+  {
+    "id": "animals-13",
+    "name": "Snail race",
+    "names": {
+      "en": "Snail race",
+      "ru": "Гонки улиток",
+      "ms": "Lumba siput",
+      "zh": "蜗牛赛跑"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-13.gif",
+    "project": "animals-13.json",
+    "poster": "animals-13.png"
+  },
+  {
+    "id": "animals-14",
+    "name": "Bat cave",
+    "names": {
+      "en": "Bat cave",
+      "ru": "Пещера летучих мышей",
+      "ms": "Gua kelawar",
+      "zh": "蝙蝠洞"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-14.gif",
+    "project": "animals-14.json",
+    "poster": "animals-14.png"
+  },
+  {
+    "id": "animals-15",
+    "name": "Penguin march",
+    "names": {
+      "en": "Penguin march",
+      "ru": "Марш пингвинов",
+      "ms": "Perarakan penguin",
+      "zh": "企鹅行军"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-15.gif",
+    "project": "animals-15.json",
+    "poster": "animals-15.png"
+  },
+  {
+    "id": "animals-16",
+    "name": "Duck pond",
+    "names": {
+      "en": "Duck pond",
+      "ru": "Утиный пруд",
+      "ms": "Kolam itik",
+      "zh": "鸭子池塘"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-16.gif",
+    "project": "animals-16.json",
+    "poster": "animals-16.png"
+  },
+  {
+    "id": "animals-17",
+    "name": "Spider crawl",
+    "names": {
+      "en": "Spider crawl",
+      "ru": "Паучьи шаги",
+      "ms": "Labah-labah merayap",
+      "zh": "蜘蛛爬行"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-17.gif",
+    "project": "animals-17.json",
+    "poster": "animals-17.png"
+  },
+  {
+    "id": "animals-18",
+    "name": "Panda tumble",
+    "names": {
+      "en": "Panda tumble",
+      "ru": "Кувырки панд",
+      "ms": "Panda berguling",
+      "zh": "熊猫翻滚"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-18.gif",
+    "project": "animals-18.json",
+    "poster": "animals-18.png"
+  },
+  {
+    "id": "animals-19",
+    "name": "Turtle trail",
+    "names": {
+      "en": "Turtle trail",
+      "ru": "Черепашья тропа",
+      "ms": "Jejak kura-kura",
+      "zh": "龟行小径"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-19.gif",
+    "project": "animals-19.json",
+    "poster": "animals-19.png"
+  },
+  {
+    "id": "animals-20",
+    "name": "Firefly evening",
+    "names": {
+      "en": "Firefly evening",
+      "ru": "Вечер светлячков",
+      "ms": "Senja kelip-kelip",
+      "zh": "萤火之夜"
+    },
+    "category": "animals",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "animals-20.gif",
+    "project": "animals-20.json",
+    "poster": "animals-20.png"
+  },
+  {
+    "id": "arcade-01",
+    "name": "Alien formation",
+    "names": {
+      "en": "Alien formation",
+      "ru": "Строй пришельцев",
+      "ms": "Formasi makhluk asing",
+      "zh": "外星方阵"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-01.gif",
+    "project": "arcade-01.json",
+    "poster": "arcade-01.png"
+  },
+  {
+    "id": "arcade-02",
+    "name": "Starfighter run",
+    "names": {
+      "en": "Starfighter run",
+      "ru": "Рейд истребителей",
+      "ms": "Serangan pejuang bintang",
+      "zh": "星际战机"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-02.gif",
+    "project": "arcade-02.json",
+    "poster": "arcade-02.png"
+  },
+  {
+    "id": "arcade-03",
+    "name": "Ghost corridor",
+    "names": {
+      "en": "Ghost corridor",
+      "ru": "Коридор призраков",
+      "ms": "Koridor hantu",
+      "zh": "幽灵走廊"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-03.gif",
+    "project": "arcade-03.json",
+    "poster": "arcade-03.png"
+  },
+  {
+    "id": "arcade-04",
+    "name": "Gem rush",
+    "names": {
+      "en": "Gem rush",
+      "ru": "Погоня за кристаллами",
+      "ms": "Larian permata",
+      "zh": "宝石冲刺"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-04.gif",
+    "project": "arcade-04.json",
+    "poster": "arcade-04.png"
+  },
+  {
+    "id": "arcade-05",
+    "name": "Cherry bonus",
+    "names": {
+      "en": "Cherry bonus",
+      "ru": "Вишнёвый бонус",
+      "ms": "Bonus ceri",
+      "zh": "樱桃奖励"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-05.gif",
+    "project": "arcade-05.json",
+    "poster": "arcade-05.png"
+  },
+  {
+    "id": "arcade-06",
+    "name": "Key quest",
+    "names": {
+      "en": "Key quest",
+      "ru": "Поиск ключа",
+      "ms": "Pencarian kunci",
+      "zh": "寻钥之旅"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-06.gif",
+    "project": "arcade-06.json",
+    "poster": "arcade-06.png"
+  },
+  {
+    "id": "arcade-07",
+    "name": "Sword clash",
+    "names": {
+      "en": "Sword clash",
+      "ru": "Скрещённые мечи",
+      "ms": "Pertembungan pedang",
+      "zh": "刀剑交锋"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-07.gif",
+    "project": "arcade-07.json",
+    "poster": "arcade-07.png"
+  },
+  {
+    "id": "arcade-08",
+    "name": "Treasure chest",
+    "names": {
+      "en": "Treasure chest",
+      "ru": "Сундук сокровищ",
+      "ms": "Peti harta",
+      "zh": "宝箱"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-08.gif",
+    "project": "arcade-08.json",
+    "poster": "arcade-08.png"
+  },
+  {
+    "id": "arcade-09",
+    "name": "Pixel fireball",
+    "names": {
+      "en": "Pixel fireball",
+      "ru": "Огненный шар",
+      "ms": "Bola api piksel",
+      "zh": "像素火球"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-09.gif",
+    "project": "arcade-09.json",
+    "poster": "arcade-09.png"
+  },
+  {
+    "id": "arcade-10",
+    "name": "Cloud runner",
+    "names": {
+      "en": "Cloud runner",
+      "ru": "Бег по облакам",
+      "ms": "Pelari awan",
+      "zh": "云端跑酷"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-10.gif",
+    "project": "arcade-10.json",
+    "poster": "arcade-10.png"
+  },
+  {
+    "id": "arcade-11",
+    "name": "Bouncing ball",
+    "names": {
+      "en": "Bouncing ball",
+      "ru": "Прыгающий мяч",
+      "ms": "Bola melantun",
+      "zh": "弹跳球"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-11.gif",
+    "project": "arcade-11.json",
+    "poster": "arcade-11.png"
+  },
+  {
+    "id": "arcade-12",
+    "name": "Brick breaker",
+    "names": {
+      "en": "Brick breaker",
+      "ru": "Разрушитель кирпичей",
+      "ms": "Pemecah bata",
+      "zh": "打砖块"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-12.gif",
+    "project": "arcade-12.json",
+    "poster": "arcade-12.png"
+  },
+  {
+    "id": "arcade-13",
+    "name": "Falling blocks",
+    "names": {
+      "en": "Falling blocks",
+      "ru": "Падающие блоки",
+      "ms": "Blok jatuh",
+      "zh": "方块下落"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-13.gif",
+    "project": "arcade-13.json",
+    "poster": "arcade-13.png"
+  },
+  {
+    "id": "arcade-14",
+    "name": "Racing road",
+    "names": {
+      "en": "Racing road",
+      "ru": "Гоночная трасса",
+      "ms": "Jalan lumba",
+      "zh": "赛车道"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-14.gif",
+    "project": "arcade-14.json",
+    "poster": "arcade-14.png"
+  },
+  {
+    "id": "arcade-15",
+    "name": "Pixel maze",
+    "names": {
+      "en": "Pixel maze",
+      "ru": "Пиксельный лабиринт",
+      "ms": "Maze piksel",
+      "zh": "像素迷宫"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-15.gif",
+    "project": "arcade-15.json",
+    "poster": "arcade-15.png"
+  },
+  {
+    "id": "arcade-16",
+    "name": "Coin cascade",
+    "names": {
+      "en": "Coin cascade",
+      "ru": "Каскад монет",
+      "ms": "Lata syiling",
+      "zh": "金币瀑布"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-16.gif",
+    "project": "arcade-16.json",
+    "poster": "arcade-16.png"
+  },
+  {
+    "id": "arcade-17",
+    "name": "Dungeon torches",
+    "names": {
+      "en": "Dungeon torches",
+      "ru": "Факелы подземелья",
+      "ms": "Obor penjara bawah tanah",
+      "zh": "地牢火把"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-17.gif",
+    "project": "arcade-17.json",
+    "poster": "arcade-17.png"
+  },
+  {
+    "id": "arcade-18",
+    "name": "Portal jump",
+    "names": {
+      "en": "Portal jump",
+      "ru": "Прыжок в портал",
+      "ms": "Lompatan portal",
+      "zh": "传送门跳跃"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-18.gif",
+    "project": "arcade-18.json",
+    "poster": "arcade-18.png"
+  },
+  {
+    "id": "arcade-19",
+    "name": "Boss shield",
+    "names": {
+      "en": "Boss shield",
+      "ru": "Щит босса",
+      "ms": "Perisai bos",
+      "zh": "首领护盾"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-19.gif",
+    "project": "arcade-19.json",
+    "poster": "arcade-19.png"
+  },
+  {
+    "id": "arcade-20",
+    "name": "Victory fireworks",
+    "names": {
+      "en": "Victory fireworks",
+      "ru": "Победный фейерверк",
+      "ms": "Bunga api kemenangan",
+      "zh": "胜利烟花"
+    },
+    "category": "arcade",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "arcade-20.gif",
+    "project": "arcade-20.json",
+    "poster": "arcade-20.png"
+  },
+  {
+    "id": "abstract-01",
+    "name": "Rainbow sine",
+    "names": {
+      "en": "Rainbow sine",
+      "ru": "Радужная синусоида",
+      "ms": "Sinus pelangi",
+      "zh": "彩虹正弦"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-01.gif",
+    "project": "abstract-01.json",
+    "poster": "abstract-01.png"
+  },
+  {
+    "id": "abstract-02",
+    "name": "Double helix",
+    "names": {
+      "en": "Double helix",
+      "ru": "Двойная спираль",
+      "ms": "Heliks berganda",
+      "zh": "双螺旋"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-02.gif",
+    "project": "abstract-02.json",
+    "poster": "abstract-02.png"
+  },
+  {
+    "id": "abstract-03",
+    "name": "Diamond conveyor",
+    "names": {
+      "en": "Diamond conveyor",
+      "ru": "Алмазный конвейер",
+      "ms": "Penghantar berlian",
+      "zh": "菱形传送带"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-03.gif",
+    "project": "abstract-03.json",
+    "poster": "abstract-03.png"
+  },
+  {
+    "id": "abstract-04",
+    "name": "Plasma flow",
+    "names": {
+      "en": "Plasma flow",
+      "ru": "Плазменный поток",
+      "ms": "Aliran plasma",
+      "zh": "等离子流"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-04.gif",
+    "project": "abstract-04.json",
+    "poster": "abstract-04.png"
+  },
+  {
+    "id": "abstract-05",
+    "name": "Checker waves",
+    "names": {
+      "en": "Checker waves",
+      "ru": "Шахматные волны",
+      "ms": "Gelombang dam",
+      "zh": "棋盘波浪"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-05.gif",
+    "project": "abstract-05.json",
+    "poster": "abstract-05.png"
+  },
+  {
+    "id": "abstract-06",
+    "name": "Neon rain",
+    "names": {
+      "en": "Neon rain",
+      "ru": "Неоновый дождь",
+      "ms": "Hujan neon",
+      "zh": "霓虹雨"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-06.gif",
+    "project": "abstract-06.json",
+    "poster": "abstract-06.png"
+  },
+  {
+    "id": "abstract-07",
+    "name": "Expanding ripples",
+    "names": {
+      "en": "Expanding ripples",
+      "ru": "Расходящиеся круги",
+      "ms": "Riak mengembang",
+      "zh": "扩散涟漪"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-07.gif",
+    "project": "abstract-07.json",
+    "poster": "abstract-07.png"
+  },
+  {
+    "id": "abstract-08",
+    "name": "Zigzag ribbons",
+    "names": {
+      "en": "Zigzag ribbons",
+      "ru": "Зигзаги лент",
+      "ms": "Reben zigzag",
+      "zh": "锯齿彩带"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-08.gif",
+    "project": "abstract-08.json",
+    "poster": "abstract-08.png"
+  },
+  {
+    "id": "abstract-09",
+    "name": "Equalizer bounce",
+    "names": {
+      "en": "Equalizer bounce",
+      "ru": "Прыжки эквалайзера",
+      "ms": "Lantunan penyama",
+      "zh": "均衡器跳动"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-09.gif",
+    "project": "abstract-09.json",
+    "poster": "abstract-09.png"
+  },
+  {
+    "id": "abstract-10",
+    "name": "Rotating spokes",
+    "names": {
+      "en": "Rotating spokes",
+      "ru": "Вращающиеся лучи",
+      "ms": "Jejari berputar",
+      "zh": "旋转光芒"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-10.gif",
+    "project": "abstract-10.json",
+    "poster": "abstract-10.png"
+  },
+  {
+    "id": "abstract-11",
+    "name": "Interlaced weave",
+    "names": {
+      "en": "Interlaced weave",
+      "ru": "Движущееся плетение",
+      "ms": "Anyaman bersilang",
+      "zh": "交织纹理"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-11.gif",
+    "project": "abstract-11.json",
+    "poster": "abstract-11.png"
+  },
+  {
+    "id": "abstract-12",
+    "name": "Color shutters",
+    "names": {
+      "en": "Color shutters",
+      "ru": "Цветные шторки",
+      "ms": "Pengatup warna",
+      "zh": "彩色百叶窗"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-12.gif",
+    "project": "abstract-12.json",
+    "poster": "abstract-12.png"
+  },
+  {
+    "id": "abstract-13",
+    "name": "Lava stream",
+    "names": {
+      "en": "Lava stream",
+      "ru": "Поток лавы",
+      "ms": "Aliran lava",
+      "zh": "熔岩流"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-13.gif",
+    "project": "abstract-13.json",
+    "poster": "abstract-13.png"
+  },
+  {
+    "id": "abstract-14",
+    "name": "Prism sweep",
+    "names": {
+      "en": "Prism sweep",
+      "ru": "Проход призмы",
+      "ms": "Sapuan prisma",
+      "zh": "棱镜扫光"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-14.gif",
+    "project": "abstract-14.json",
+    "poster": "abstract-14.png"
+  },
+  {
+    "id": "abstract-15",
+    "name": "Pulse rings",
+    "names": {
+      "en": "Pulse rings",
+      "ru": "Пульсирующие кольца",
+      "ms": "Gelang denyut",
+      "zh": "脉冲环"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-15.gif",
+    "project": "abstract-15.json",
+    "poster": "abstract-15.png"
+  },
+  {
+    "id": "abstract-16",
+    "name": "Kaleidoscope",
+    "names": {
+      "en": "Kaleidoscope",
+      "ru": "Калейдоскоп",
+      "ms": "Kaleidoskop",
+      "zh": "万花筒"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-16.gif",
+    "project": "abstract-16.json",
+    "poster": "abstract-16.png"
+  },
+  {
+    "id": "abstract-17",
+    "name": "Ribbon braid",
+    "names": {
+      "en": "Ribbon braid",
+      "ru": "Коса из лент",
+      "ms": "Jalinan reben",
+      "zh": "彩带编织"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-17.gif",
+    "project": "abstract-17.json",
+    "poster": "abstract-17.png"
+  },
+  {
+    "id": "abstract-18",
+    "name": "Pixel whirlpool",
+    "names": {
+      "en": "Pixel whirlpool",
+      "ru": "Пиксельный водоворот",
+      "ms": "Pusaran piksel",
+      "zh": "像素漩涡"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-18.gif",
+    "project": "abstract-18.json",
+    "poster": "abstract-18.png"
+  },
+  {
+    "id": "abstract-19",
+    "name": "Spark cascade",
+    "names": {
+      "en": "Spark cascade",
+      "ru": "Каскад искр",
+      "ms": "Lata percikan",
+      "zh": "火花瀑布"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-19.gif",
+    "project": "abstract-19.json",
+    "poster": "abstract-19.png"
+  },
+  {
+    "id": "abstract-20",
+    "name": "Chromatic tide",
+    "names": {
+      "en": "Chromatic tide",
+      "ru": "Цветной прилив",
+      "ms": "Pasang kromatik",
+      "zh": "色彩潮汐"
+    },
+    "category": "abstract",
+    "description": "Original text-free animated pixel scene.",
+    "frames": 48,
+    "delay": 80,
+    "gif": "abstract-20.gif",
+    "project": "abstract-20.json",
+    "poster": "abstract-20.png"
   }
 ]

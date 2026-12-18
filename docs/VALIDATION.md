@@ -1,14 +1,19 @@
-# Проверка 18 декабря 2026
+# Validation — v0.2.0, 18 December 2026
 
-- `node --test`: 9/9 успешно. Сборка потока RGB, порядок байтов, заполнение пакетов, граничное количество, ограничения, ресэмплинг времени, геометрия, валидация проекта, обработка ответов и таймаут HID.
-- Chrome: редактор отображается, встроенный GIF декодируется через ImageDecoder. Три исходных кадра (красный 100 мс, зелёный 300 мс, синий 100 мс) дают пять выходных при интервале 100 мс, общая длительность 0,50 сек.
-- Chrome: дублирование увеличивает 5→6, удаление возвращает 6→5.
-- Chrome: обрезка 0,20–0,45 сек даёт три кадра и длительность 0,30 сек (округление до интервала).
-- Сохранённый через браузер JSON прочитан с диска и проверен: три кадра по 765 байт, первые пиксели зелёный / зелёный / синий, интервал 100 мс. Это также проверяет декодер и порядок ресэмплированных кадров.
-- В консоли браузера ошибок JavaScript не обнаружено.
-- Автоматический выбор локального файла через расширение Chrome недоступен без Allow access to file URLs. Декодер проверен встроенным файлом через тот же путь преобразования. Обычный ручной выбор файла пользователем не требует этого разрешения расширения.
-- Первый аппаратный тест: пользователь подтвердил успешную загрузку и правильное отображение пресета «Малайзия · флаг». Подключение и запись выполнены пользователем вручную; журнал HID-подтверждений агентом не записан. Замечание: исходная волна из изменения яркости была плохо заметна.
-- После обратной связи пресет обновлён: геометрическое смещение полос на ±1,35 пикселя, яркость 55–100%, интервал 80 мс, 40 кадров (цикл 3,2 секунды). Полумесяц и звезда неподвижны. Обновлённую анимацию ещё нужно оценить на клавиатуре.
+- `node --test tests/*.test.mjs`: 12/12 passed. Covers RGB byte order, packet boundaries, frame limits, GIF timeline resampling, fitting, malformed project data, mocked HID acknowledgements/timeouts, all 200 presets and four complete language dictionaries.
+- All seven new categories contain exactly 20 animations. Every one of the 200 entries has English, Russian, Malay and Chinese names.
+- All 140 generated GIFs were decoded with Pillow and compared byte-for-byte with their RGB JSON projects, including frame duration and infinite looping. Each project contains 48 frames at 80 ms (3.84 seconds).
+- The 140 new animation sequences have distinct SHA-256 hashes and at least 12 distinct frames. Mean changed pixels across 480 ms range from 16.5 to 255 out of 255. This is a software movement metric, not a hardware visibility measurement.
+- Chrome: default English renders correctly. Switching through Russian, Malay and Chinese preserves a manually duplicated animation (49 frames), current frame and timing. Chinese preference survives reload. Restored English afterwards.
+- Chrome: search for a Russian panda name returns matching presets while the UI is English. BTS category selection and playback work.
+- Chrome: the sample GIF's three source frames with 100/300/100 ms delays produce five output frames and 0.50 seconds at a 100 ms interval.
+- Chrome: no JavaScript errors observed during these checks. Keyboard upload remains disabled without a connection.
+- Visual contact-sheet review: BTS and China motifs are legible as simplified five-row pixel illustrations. Fine cultural and flag details cannot be represented literally at this resolution.
 
-- Библиотека расширена до 60 оригинальных пресетов. Все проекты проходят кодировщик; для новых 40 GIF выполнено обратное декодирование и сравнение RGB-кадров и таймингов.
-- Новый флаг с сильной волной проверен в предпросмотре Chrome, 48 кадров / 80 мс; эта версия на устройство не записывалась.
+## Hardware scope
+
+An earlier Malaysia flag upload was confirmed working by the owner. The new 140 presets were not uploaded to the keyboard, and no new hardware write or firmware operation was performed for this release. Compatibility of every scene with every hardware revision has not been tested. Read-back backup is not implemented. macOS/Linux hardware access was not tested.
+
+## Reproduce
+
+Run `node --test tests/*.test.mjs`. To regenerate assets and repeat GIF validation, install `requirements-presets.txt`, then run `generate_presets.py`, `generate_malaysia40.py`, and `generate_expansion140.py` from `scripts/`, in that order. The last generator writes detailed metrics to ignored `test-results/expansion140-validation.json`.

@@ -1,8 +1,9 @@
+import {t} from './i18n.js';
 export const WIDTH=51, HEIGHT=5, FRAME_BYTES=WIDTH*HEIGHT*3;
 export function validateFrames(frames,delay,maxFrames=1000){
-  if(!Array.isArray(frames)||!frames.length||frames.length>maxFrames)throw Error(`Число кадров должно быть от 1 до ${maxFrames}.`);
-  if(!Number.isInteger(delay)||delay<20||delay>560||delay%10)throw Error('Интервал должен быть кратен 10 мс, от 20 до 560 мс.');
-  for(const frame of frames)if(!(frame instanceof Uint8Array)||frame.length!==FRAME_BYTES)throw Error('Неверный размер кадра.');
+  if(!Array.isArray(frames)||!frames.length||frames.length>maxFrames)throw Error(t('errFrameCount',{n:maxFrames}));
+  if(!Number.isInteger(delay)||delay<20||delay>560||delay%10)throw Error(t('errInterval'));
+  for(const frame of frames)if(!(frame instanceof Uint8Array)||frame.length!==FRAME_BYTES)throw Error(t('errFrameSize'));
 }
 export function encodeAnimation(frames,delay,maxFrames=1000){
   validateFrames(frames,delay,maxFrames);
@@ -11,7 +12,7 @@ export function encodeAnimation(frames,delay,maxFrames=1000){
   frames.forEach((f,i)=>data.set(f,4+i*FRAME_BYTES));return data;
 }
 export function packets(data,packetSize){
-  if(!Number.isInteger(packetSize)||packetSize<9||packetSize>65536)throw Error('Неизвестный размер HID-пакета.');
+  if(!Number.isInteger(packetSize)||packetSize<9||packetSize>65536)throw Error(t('errPacket'));
   const size=packetSize-8, count=Math.ceil(data.length/size),floor=Math.floor(data.length/size);
   return Array.from({length:count},(_,i)=>{
     const p=new Uint8Array(packetSize);
@@ -22,8 +23,8 @@ export function packets(data,packetSize){
 }
 export function sampleTimeline(durations,step,start=0,end=Infinity){
   const total=durations.reduce((a,b)=>a+b,0);end=Math.min(end,total);
-  if(!(step>=20)||!Number.isFinite(start)||start<0||!(end>start))throw Error('Проверьте начало и конец фрагмента.');
-  if(Math.ceil((end-start)/step)>1000)throw Error('Больше 1000 кадров: сократите фрагмент или увеличьте интервал.');
+  if(!(step>=20)||!Number.isFinite(start)||start<0||!(end>start))throw Error(t('errTrim'));
+  if(Math.ceil((end-start)/step)>1000)throw Error(t('errTooMany'));
   const result=[];let index=0,boundary=durations[0];
   for(let t=start;t<end;t+=step){while(index<durations.length-1&&t>=boundary)boundary+=durations[++index];result.push(index);}
   return result;
@@ -34,10 +35,11 @@ export function fitRect(sw,sh,mode){
   return [(WIDTH-sw*scale)/2,(HEIGHT-sh*scale)/2,sw*scale,sh*scale];
 }
 export function parseProject(text){
-  const p=JSON.parse(text);
-  if(p.format!=='atmos-pixel-studio/1'||p.width!==WIDTH||p.height!==HEIGHT||!Array.isArray(p.frames)||p.frames.length>1000)throw Error('Это не проект ATMOS Pixel Studio.');
+  let p;try{p=JSON.parse(text);}catch{throw Error(t('errProject'));}
+  if(!p||typeof p!=='object')throw Error(t('errProject'));
+  if(p.format!=='atmos-pixel-studio/1'||p.width!==WIDTH||p.height!==HEIGHT||!Array.isArray(p.frames)||p.frames.length>1000)throw Error(t('errProject'));
   const frames=p.frames.map(f=>{
-    if(!Array.isArray(f)||f.length!==FRAME_BYTES||f.some(v=>!Number.isInteger(v)||v<0||v>255))throw Error('Повреждены данные кадра.');
+    if(!Array.isArray(f)||f.length!==FRAME_BYTES||f.some(v=>!Number.isInteger(v)||v<0||v>255))throw Error(t('errFrameData'));
     return Uint8Array.from(f);
   });validateFrames(frames,p.delay);return {...p,frames};
 }

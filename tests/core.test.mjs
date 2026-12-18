@@ -42,5 +42,5 @@ test('HID waiter installed before send and ignores unrelated commands',async()=>
   const d=new MockHid();const result=await exchange(d,{id:0},Uint8Array.from([170,65]),50);assert.equal(result[1],65);
 });
 test('HID timeout fails rather than reporting success',async()=>{
-  const d=new EventTarget();d.sendReport=async()=>{};await assert.rejects(exchange(d,{id:0},Uint8Array.from([170,65]),10),/ответила/);
+  const d=new EventTarget();d.sendReport=async()=>{};await assert.rejects(exchange(d,{id:0},Uint8Array.from([170,65]),10),/did not respond/);
 });
