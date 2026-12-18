@@ -1,0 +1,2 @@
+# Optional: only for regenerating presets, not for running the editor.
+Pillow>=12.1,<14

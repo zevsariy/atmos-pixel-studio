@@ -1,0 +1,1 @@
+{"name":"atmos-pixel-studio","version":"0.1.0","private":true,"description":"Local GIF editor and 60 animated presets for VOICSKY ATMOS 87 Pixel Grid (51x5 RGB), with optional WebHID upload.","type":"module","engines":{"node":">=22"},"scripts":{"test":"node --test","start":"node server.mjs"}}

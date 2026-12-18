@@ -1,0 +1,15 @@
+research/*.js
+research/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+research/*.html
+test-results/
+research/analysis-tools/
+research/firmware/*.bin
+research/firmware/*.hex
