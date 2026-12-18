@@ -26,11 +26,12 @@ test('HTML translation bindings exist and preserve accessible labels',async()=>{
  assert.match(html,/<select id="language">/);
 });
 
-test('200 localized preset names and seven new packs of 20',async()=>{
+test('240 localized preset names, seven packs of 20 and four fan packs of 10',async()=>{
  const list=JSON.parse(await readFile(new URL('../public/presets/index.json',import.meta.url),'utf8'));
  for(const item of list){
   for(const lang of Object.keys(languages)){assert.ok(item.names?.[lang],`${item.id}:${lang}`);setLocale(lang);assert.equal(presetName(item),item.names[lang]);}
  }
  for(const category of ['bts','china','space','ocean','animals','arcade','abstract'])assert.equal(list.filter(i=>i.category===category).length,20,category);
+ for(const category of ['bts-logo','bt21','suga','suga-names'])assert.equal(list.filter(i=>i.category===category).length,10,category);
  setLocale('en');
 });

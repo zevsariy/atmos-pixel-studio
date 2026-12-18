@@ -17,3 +17,9 @@ An earlier Malaysia flag upload was confirmed working by the owner. The new 140 
 ## Reproduce
 
 Run `node --test tests/*.test.mjs`. To regenerate assets and repeat GIF validation, install `requirements-presets.txt`, then run `generate_presets.py`, `generate_malaysia40.py`, and `generate_expansion140.py` from `scripts/`, in that order. The last generator writes detailed metrics to ignored `test-results/expansion140-validation.json`.
+
+## v0.2.1 — 240 presets
+
+The four additional 10-animation collections cover the BTS tour emblem, BT21 characters, SUGA / SHOOKY, and animated SUGA / AGUST D / YOONGI / MIN YOONGI nameplates. All 40 saved GIFs decode exactly to their JSON frames and 80 ms timing, with at least 12 distinct frames and unique sequence hashes. Movement is verified across 480 ms samples. The complete 240-entry manifest has four-language names and all referenced files.
+
+Run `node --test tests/*.test.mjs` for all 12 tests. Regenerate in order: base presets, Malaysia 40, expansion 140, fandom 30, SUGA names 10. The last two scripts are `scripts/generate_bts_fandom30.py` and `scripts/generate_suga_names10.py`. This release performs no keyboard write.

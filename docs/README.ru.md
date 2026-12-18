@@ -1,9 +1,9 @@
 # ATMOS Pixel Studio — запуск и работа
 
-Локальный редактор GIF для Pixel Grid клавиатуры VOICSKY ATMOS 87: **51 × 5 RGB**, 200 готовых анимаций, импорт изображений и рисование по кадрам.
+Локальный редактор GIF для Pixel Grid клавиатуры VOICSKY ATMOS 87: **51 × 5 RGB**, 240 готовых анимаций, импорт изображений и рисование по кадрам.
 
 1. Установите [Node.js 22 или новее](https://nodejs.org/en/download).
-2. Скачайте **atmos-pixel-studio-v0.2.0.zip** из [последнего релиза](https://github.com/zevsariy/atmos-pixel-studio/releases/latest).
+2. Скачайте **atmos-pixel-studio-v0.2.1.zip** из [последнего релиза](https://github.com/zevsariy/atmos-pixel-studio/releases/latest).
 3. Распакуйте архив целиком. В Windows запустите **start-windows.cmd** двойным щелчком.
 4. Откройте **http://127.0.0.1:8787/** в настольном Chrome или Edge.
 5. В меню **Language** выберите **Русский**. Выбор сохраняется в браузере.
@@ -23,3 +23,5 @@
 Язык интерфейса студии можно переключать между английским, русским, малайским и китайским. **Меню TFT и прошивка самой клавиатуры не меняются.**
 
 [Полное описание проекта](../README.md) · [Проверки](VALIDATION.md) · [Протокол](PROTOCOL.md)
+
+В версии 0.2.1 добавлены ещё 40 пресетов: логотип тура BTS, персонажи BT21, SUGA/SHOOKY и анимированные имена SUGA, AGUST D, YOONGI, MIN YOONGI — по 10 в каждой коллекции. Всего 240.

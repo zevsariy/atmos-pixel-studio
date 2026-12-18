@@ -16,7 +16,7 @@ function applyLanguage(){
  $('connect').textContent=t(device.info?'reconnect':'connect');
  $('device').textContent=device.info?t('device',{version:device.info.firmware.toFixed(2),n:device.info.maxFrames}):t('noDevice');
  if(selectedPreset)$('filename').textContent=presetName(selectedPreset);else if(filenameKey)$('filename').textContent=t(filenameKey);
- $('libraryHint').textContent=t('libraryHint',{count:presetList.length||200});$('downloadAll').textContent=t('downloadAll',{count:presetList.length||200});
+ $('libraryHint').textContent=t('libraryHint',{count:presetList.length||240});$('downloadAll').textContent=t('downloadAll',{count:presetList.length||240});
  renderCategories();renderPresets();refresh();showStatus();
 }
 $('language').onchange=()=>{setLocale($('language').value);try{localStorage.setItem('atmos-language',getLocale());}catch{}applyLanguage();};

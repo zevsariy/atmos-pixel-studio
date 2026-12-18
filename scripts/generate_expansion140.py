@@ -330,7 +330,7 @@ def main():
    sheets[0].save(OUT/f'{cat}-preview-{page+1}.png')
    sheets[0].save(OUT/f'{cat}-preview-{page+1}.gif',save_all=True,append_images=sheets[1:],duration=DELAY*2,loop=0,optimize=True)
  old=json.loads((OUT/'index.json').read_text(encoding='utf-8'))
- combined=[e for e in old if e['id'] not in {x['id'] for x in entries}]+entries
+ combined=[e for e in old if e['id'] not in {x['id'] for x in entries} and e['category'] not in ('bts-logo','bt21','suga','suga-names')]+entries
  legacy=json.loads((ROOT/'scripts/legacy-names.json').read_text(encoding='utf-8'))
  for e in combined:
   if e['id'] in legacy:
